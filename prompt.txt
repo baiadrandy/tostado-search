@@ -1,0 +1,114 @@
+================================================================================
+EXPANDED PROJECT PROMPT: FEDERATED INVENTORY SEARCH SERVICE
+================================================================================
+
+PROJECT OVERVIEW:
+Create a web application that enables employees to search for inventory 
+distributed across multiple company sites in a unified interface, secured 
+by OneID authentication.
+
+CORE REQUIREMENTS:
+- Federate search requests across all site-specific inventory services
+- Allow users to search all sites or specify one or more sites
+- Secure all access via OneID authentication
+- Aggregate and present results from multiple sources
+
+TECHNICAL SPECIFICATIONS:
+
+Architecture:
+- Frontend: ReactJS
+- Backend: We will use Python.
+- Protocol: REST API
+- Data aggregation: parallel federated requests
+
+Authentication:
+- OneID SSO integration
+- Token-based API authentication between services
+- Provision for Role-based, but we will not do it at this time.
+
+Inventory Data Structure:
+- Site ID, Item ID, SKU, Description, Assignee
+- Quantity available, Location, Last updated timestamp
+
+Performance Requirements:
+- Maximum response time for federated search: [e.g., 5 seconds]
+- Parallel site querying strategy
+- Caching strategy for frequently searched items, with the option to reset or clear the search cache. 
+
+User Interface:
+- Multi-select site chooser (select specific sites or "all sites")
+- Search filters: by SKU, description, quantity range, etc.
+- Result sorting and pagination
+- Error indicators for unavailable sites
+
+Error Handling & Resilience:
+- Gracefully handle site service outages
+- Partial results if some sites fail
+- Retry logic and timeout handling
+- User notifications for service failures
+
+Result Aggregation:
+- Deduplication strategy if items appear at multiple sites
+- Sorting strategy (by site, by quantity, by relevance)
+- Display format is table where appropriate and list if needed.
+
+Scalability Considerations:
+- Expected number of sites: 10
+- Expected concurrent users: 100
+- Query volume: 500 per day but based on acceptance this can be quite large.
+
+================================================================================
+DETAILED SPECIFICATION TEMPLATE
+================================================================================
+
+1. FUNCTIONAL REQUIREMENTS
+   - User can search inventory by multiple criteria
+   - User can filter by site(s)
+   - System returns aggregated results from all selected sites
+   - User authentication via OneID is mandatory
+   - Search history tracking (optional)
+
+2. NON-FUNCTIONAL REQUIREMENTS
+   - Performance: 5 seconds`
+   - Availability: 24/7
+   - Scalability: 100
+   - Security: OneID compliant, data encryption
+   - Maintainability: [Code standards, documentation]
+
+3. INTEGRATION POINTS
+   - OneID authentication server
+   - Each site's inventory API endpoints
+   - We know that it will be JIRA and Apple AIR Table
+   
+
+4. DEPLOYMENT
+   - Environment: On-premise 
+   - CI/CD pipeline: N/A
+   - Monitoring and logging requirements
+
+5. SUCCESS CRITERIA
+   - All searches return results in under [X seconds]
+   - 99.5%+ uptime excluding site outages
+   - Support for [X] concurrent users
+   - 100% OneID authentication enforcement
+
+================================================================================
+PROMPT TEMPLATE FOR FUTURE USE
+================================================================================
+
+PROJECT: [Flynn's Device Management Search Tool]
+PURPOSE: [The ability for testers and developers to locate devices to test on. ]
+
+BUSINESS REQUIREMENTS:
+- Requirement 1: [As a QA or a developer tester, I need to find if a device, that I want to test the software on, is available.]
+- Requirement 2: [As a device owner, I will receive a phone call or someone will come to my site and borrow the device.]
+
+TECHNICAL REQUIREMENTS:
+- Platform: Web
+- Frontend Stack: ReactJS
+- Backend Stack: Python
+- Authentication: OIDC - to OneID
+- Data Integration: TBD
+
+DATA & PERFORMANCE:
+- Storage requirements: None

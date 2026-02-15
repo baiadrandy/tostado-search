@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family:
+    "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+    "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+/* Material-UI Overrides */
+.MuiContainer-root {
+  flex: 1;
+}
+
+/* Search Results */
+.search-result {
+  border-left: 4px solid #1976d2;
+  transition: all 0.3s ease;
+}
+
+.search-result:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.site-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+.site-badge.jira {
+  background-color: #0052cc;
+  color: white;
+}
+
+.site-badge.airtable {
+  background-color: #d9534f;
+  color: white;
+}
+
+/* Loading Spinner */
+.spinner {
+  display: inline-block;
+}
+
+/* Error Message */
+.error-message {
+  border-left: 4px solid #f44336;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .MuiAppBar-root {
+    padding: 8px;
+  }
+
+  .MuiContainer-root {
+    padding: 12px;
+  }
+}

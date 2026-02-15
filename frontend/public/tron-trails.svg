@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="yellowGlow" x1="0" y1="0" x2="100" y2="0">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFD700" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blueGlow" x1="0" y1="0" x2="100" y2="0">
+      <stop offset="0%" stop-color="#0096FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0096FF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#0096FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Light background (transparent for overlay) -->
+  <rect width="1600" height="900" fill="transparent"/>
+  
+  <!-- Yellow horizontal trail 1 - Top -->
+  <line x1="0" y1="150" x2="1600" y2="150" stroke="#FFD700" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Yellow horizontal trail 2 - Bottom -->
+  <line x1="0" y1="700" x2="1600" y2="700" stroke="#FFD700" stroke-width="2" opacity="0.35"/>
+  
+  <!-- Blue horizontal trail - Middle -->
+  <line x1="0" y1="420" x2="1600" y2="420" stroke="#0096FF" stroke-width="2" opacity="0.38"/>
+  
+  <!-- Yellow vertical trail - Left -->
+  <line x1="300" y1="0" x2="300" y2="900" stroke="#FFD700" stroke-width="2" opacity="0.4"/>
+  
+  <!-- Yellow vertical trail - Right -->
+  <line x1="1200" y1="0" x2="1200" y2="900" stroke="#FFD700" stroke-width="2" opacity="0.35"/>
+  
+  <!-- Blue vertical trail - Left center -->
+  <line x1="600" y1="0" x2="600" y2="900" stroke="#0096FF" stroke-width="2" opacity="0.38"/>
+  
+  <!-- Blue vertical trail - Right center -->
+  <line x1="1000" y1="0" x2="1000" y2="900" stroke="#0096FF" stroke-width="2" opacity="0.32"/>
+  
+  <!-- Intersections/corners with glow effect -->
+  <circle cx="300" cy="150" r="3" fill="#FFD700" opacity="0.5"/>
+  <circle cx="1200" cy="700" r="3" fill="#FFD700" opacity="0.5"/>
+  <circle cx="600" cy="420" r="3" fill="#0096FF" opacity="0.5"/>
+  <circle cx="1000" cy="420" r="3" fill="#0096FF" opacity="0.48"/>
+</svg>

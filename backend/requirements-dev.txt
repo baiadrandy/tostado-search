@@ -1,0 +1,35 @@
+# Development dependencies for Flynn's Device Management Search Backend
+# Install with: pip install -r requirements-dev.txt
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-watch==4.2.0
+
+# Code Quality
+black==23.12.1
+flake8==6.1.0
+mypy==1.7.1
+isort==5.13.2
+pylint==3.0.3
+
+# Type Stubs
+types-setuptools==69.0.0.0
+
+# Debugging
+ipython==8.18.1
+ipdb==0.13.13
+
+# API Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.4
+
+# Linting for type hints
+sqlalchemy-stubs==0.4
+
+# Pre-commit hooks
+pre-commit==3.6.0
+
+# Development server reloading
+watchfiles==0.21.0
